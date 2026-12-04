@@ -4,16 +4,12 @@
 <!-- HERO                                                                    -->
 <!-- ======================================================================= -->
 
-<img src="./assets/hero-banner.png" width="100%" alt="Samrat — Cosmic Painted Space Banner" />
+<img src="./assets/hero-banner.png" width="100%" alt="YUVS — Cosmic Painted Space Banner" />
 
-<br/><br/>
-
-<h1>SAMRAT · <a href="https://github.com/samrat-9"><code>@yuvs</code></a></h1>
+<h1>YUVS — <a href="https://github.com/samrat-9"><code>@samrat-9</code></a></h1>
 
 **Web Developer · Cryptography Enthusiast**  
 *Building real products. Exploring cryptography in the browser. Deep into the trenches.*
-
-<br/>
 
 <p>
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Web%20%26%20Full--Stack-22c55e?style=for-the-badge&logo=githubsponsors&logoColor=f8fafc&labelColor=050a18" alt="Open to work" />
@@ -27,8 +23,6 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a18,50:1d4ed8,100:050a18&height=2&section=header" width="100%" alt="" />
-
-<br/>
 
 <!-- ======================================================================= -->
 <!-- ABOUT ME                                                                -->
@@ -52,12 +46,14 @@ actually usable in the browser — without unnecessary backends or libraries.
 
 <table align="center" width="100%">
 <tr>
-<td width="42%" align="center" valign="middle">
+<td width="40%" align="center" valign="top">
 
 <img src="./assets/space-artwork.png" width="100%" alt="Almost Touching Above Earth" />
+<br/>
+<sub><b>Almost Touching Above Earth</b><br/><i>Reaching across the void — built in the trenches.</i></sub>
 
 </td>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
 ```bash
 samrat@yuvs:~$ whoami
@@ -83,19 +79,13 @@ samrat@yuvs:~$ status --live
 </tr>
 </table>
 
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a18,50:1d4ed8,100:050a18&height=2&section=header" width="100%" alt="" />
-
-<br/>
 
 <!-- ======================================================================= -->
 <!-- TECH STACK                                                              -->
 <!-- ======================================================================= -->
 
 <h2 align="center">🛠️ Tech Stack</h2>
-
-<br/>
 
 <table align="center" width="100%">
 <tr>
@@ -144,7 +134,6 @@ samrat@yuvs:~$ status --live
 <br/><br/>
 <sub>Git · GitHub · Vercel · Netlify · VS Code</sub>
 
-<br/>
 <p>
   <img src="https://img.shields.io/badge/Vercel-050a18?style=for-the-badge&logo=vercel&logoColor=f8fafc" alt="Vercel" />
   <img src="https://img.shields.io/badge/Netlify-050a18?style=for-the-badge&logo=netlify&logoColor=38bdf8" alt="Netlify" />
@@ -155,19 +144,13 @@ samrat@yuvs:~$ status --live
 </tr>
 </table>
 
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a18,50:1d4ed8,100:050a18&height=2&section=header" width="100%" alt="" />
-
-<br/>
 
 <!-- ======================================================================= -->
 <!-- FEATURED PROJECTS                                                       -->
 <!-- ======================================================================= -->
 
 <h2 align="center">🚀 Featured Projects</h2>
-
-<br/>
 
 <table width="100%">
 <tr>
@@ -252,11 +235,7 @@ Time-blocked day view, hydration tracking, mood check-ins, and local-first stora
 </tr>
 </table>
 
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a18,50:1d4ed8,100:050a18&height=2&section=header" width="100%" alt="" />
-
-<br/>
 
 <!-- ======================================================================= -->
 <!-- WHERE WEB MEETS CRYPTO                                                  -->
@@ -310,11 +289,7 @@ const cipher = await crypto.subtle.encrypt(
 </details>
 </div>
 
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a18,50:1d4ed8,100:050a18&height=2&section=header" width="100%" alt="" />
-
-<br/>
 
 <!-- ======================================================================= -->
 <!-- CONNECT & FOOTER                                                        -->
@@ -345,11 +320,9 @@ const cipher = await crypto.subtle.encrypt(
   </a>
 </p>
 
-<br/>
-
 > **“Deep into the trenches.”**  
 > *Learning by building. Ship. Break. Fix. Repeat.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a18,35:0f2557,70:1d4ed8,100:38bdf8&height=130&section=footer" width="100%" alt="" />
+<img src="./assets/footer-wave.svg" width="100%" alt="Cosmic space wave footer" />
 
 </div>
