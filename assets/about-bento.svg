@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 396" width="100%" height="auto" role="img" aria-label="About Samrat - Terminal and Focus Areas">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1f"/>
+      <stop offset="100%" stop-color="#0d1530"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c132d"/>
+      <stop offset="100%" stop-color="#070b1c"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.1s infinite; }
+    </style>
+  </defs>
+
+  <!-- TOP LEFT: TERMINAL WINDOW (0..780, height 218) -->
+  <g transform="translate(0, 4)">
+    <rect x="0" y="0" width="780" height="218" rx="14" fill="url(#termBg)" stroke="#1e3a8a" stroke-opacity="0.7" stroke-width="1.3"/>
+    <!-- Title Bar -->
+    <path d="M 0 14 Q 0 0 14 0 L 766 0 Q 780 0 780 14 L 780 34 L 0 34 Z" fill="#0f172a"/>
+    <line x1="0" y1="34" x2="780" y2="34" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="22" cy="17" r="5.5" fill="#ef4444"/>
+    <circle cx="40" cy="17" r="5.5" fill="#f59e0b"/>
+    <circle cx="58" cy="17" r="5.5" fill="#22c55e"/>
+    <text x="390" y="21" text-anchor="middle" class="mono" font-size="11.5" fill="#94a3b8">samrat@yuvs: ~ (zsh)</text>
+
+    <!-- Terminal Lines -->
+    <g class="mono" font-size="13">
+      <text x="24" y="60" fill="#60a5fa">samrat@yuvs<tspan fill="#64748b">:</tspan><tspan fill="#f87171">~</tspan><tspan fill="#94a3b8">$ whoami</tspan></text>
+      <text x="24" y="81" fill="#e2e8f0">&gt; Samrat (<tspan fill="#93c5fd" font-weight="600">yuvs</tspan>), web developer with a cryptography background</text>
+
+      <text x="24" y="111" fill="#60a5fa">samrat@yuvs<tspan fill="#64748b">:</tspan><tspan fill="#f87171">~</tspan><tspan fill="#94a3b8">$ cat philosophy.txt</tspan></text>
+      <text x="24" y="132" fill="#e2e8f0">&gt; I learn by building. Most of what I know came from</text>
+      <text x="24" y="151" fill="#e2e8f0">  shipping things and breaking them along the way.</text>
+
+      <text x="24" y="181" fill="#60a5fa">samrat@yuvs<tspan fill="#64748b">:</tspan><tspan fill="#f87171">~</tspan><tspan fill="#94a3b8">$ status</tspan></text>
+      <text x="24" y="202" fill="#4ade80">&gt; open to work · open to collaborate</text>
+      <rect x="336" y="190" width="8" height="14" fill="#60a5fa" class="cursor"/>
+    </g>
+  </g>
+
+  <!-- TOP RIGHT: PROFILE KEY CARD (800..1200, height 218) -->
+  <g transform="translate(800, 4)">
+    <rect x="0" y="0" width="400" height="218" rx="14" fill="url(#cardBg)" stroke="#7f1d1d" stroke-opacity="0.75" stroke-width="1.3"/>
+    <rect x="0" y="0" width="400" height="4" rx="2" fill="#ef4444" fill-opacity="0.8"/>
+    <text x="24" y="34" class="mono" font-size="11.5" font-weight="700" fill="#fca5a5" letter-spacing="1.4">PROFILE // KEY METADATA</text>
+    <line x1="24" y1="46" x2="376" y2="46" stroke="#1e293b" stroke-width="1"/>
+
+    <g class="mono" font-size="12.5">
+      <text x="24" y="78" fill="#64748b">HANDLE</text>
+      <text x="150" y="78" fill="#f8fafc" font-weight="600">Samrat (yuvs)</text>
+
+      <text x="24" y="112" fill="#64748b">DOMAIN</text>
+      <text x="150" y="112" fill="#93c5fd" font-weight="600">Web × Cryptography</text>
+
+      <text x="24" y="146" fill="#64748b">APPROACH</text>
+      <text x="150" y="146" fill="#e2e8f0">Ship · Break · Fix</text>
+
+      <text x="24" y="182" fill="#64748b">AVAILABILITY</text>
+      <rect x="150" y="166" width="166" height="24" rx="12" fill="#14532d" fill-opacity="0.45" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="233" y="182" text-anchor="middle" fill="#86efac" font-size="11.5" font-weight="600">OPEN TO ROLES</text>
+    </g>
+  </g>
+
+  <!-- BOTTOM ROW: 4 FOCUS BENTO CARDS (y=242, height 148) -->
+  <!-- Card 1: Open to work -->
+  <g transform="translate(0, 242)">
+    <rect x="0" y="0" width="285" height="148" rx="14" fill="url(#cardBg)" stroke="#1e3a8a" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="20" y="0" width="70" height="3" rx="1.5" fill="#3b82f6"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#1d4ed8" fill-opacity="0.22" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <path d="M 29 33 L 36 33 L 36 30 L 43 30 L 43 33 L 43 42 L 29 42 Z" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="64" y="40" class="mono" font-size="11.5" font-weight="700" fill="#93c5fd" letter-spacing="1">OPEN TO WORK</text>
+    <text x="20" y="80" class="sans" font-size="15.5" font-weight="600" fill="#f8fafc">Web development</text>
+    <text x="20" y="102" class="sans" font-size="15.5" font-weight="600" fill="#f8fafc">roles</text>
+    <text x="20" y="128" class="mono" font-size="11" fill="#64748b">Front-end &amp; Full-stack</text>
+  </g>
+
+  <!-- Card 2: Collaborate on -->
+  <g transform="translate(305, 242)">
+    <rect x="0" y="0" width="285" height="148" rx="14" fill="url(#cardBg)" stroke="#7f1d1d" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="20" y="0" width="70" height="3" rx="1.5" fill="#ef4444"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#b91c1c" fill-opacity="0.22" stroke="#f87171" stroke-opacity="0.5"/>
+    <circle cx="32" cy="36" r="3" fill="none" stroke="#fca5a5" stroke-width="1.5"/>
+    <circle cx="41" cy="31" r="2.5" fill="none" stroke="#fca5a5" stroke-width="1.5"/>
+    <circle cx="41" cy="41" r="2.5" fill="none" stroke="#fca5a5" stroke-width="1.5"/>
+    <line x1="34.5" y1="34.5" x2="38.8" y2="32.2" stroke="#fca5a5" stroke-width="1.3"/>
+    <line x1="34.5" y1="37.5" x2="38.8" y2="39.8" stroke="#fca5a5" stroke-width="1.3"/>
+    <text x="64" y="40" class="mono" font-size="11.5" font-weight="700" fill="#fca5a5" letter-spacing="1">COLLABORATE ON</text>
+    <text x="20" y="80" class="sans" font-size="15" font-weight="600" fill="#f8fafc">Web apps &amp; privacy tools</text>
+    <text x="20" y="102" class="sans" font-size="15" font-weight="600" fill="#cbd5e1">Front end × crypto</text>
+    <text x="20" y="128" class="mono" font-size="11" fill="#64748b">Open source &amp; experiments</text>
+  </g>
+
+  <!-- Card 3: Ask me about -->
+  <g transform="translate(610, 242)">
+    <rect x="0" y="0" width="285" height="148" rx="14" fill="url(#cardBg)" stroke="#1e3a8a" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="20" y="0" width="70" height="3" rx="1.5" fill="#3b82f6"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#1d4ed8" fill-opacity="0.22" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <path d="M 36 27 L 44 31 L 44 37 C 44 41.5 36 45 36 45 C 36 45 28 41.5 28 37 L 28 31 Z" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="64" y="40" class="mono" font-size="11.5" font-weight="700" fill="#93c5fd" letter-spacing="1">ASK ME ABOUT</text>
+    <text x="20" y="80" class="sans" font-size="15" font-weight="600" fill="#f8fafc">Cryptography &amp;</text>
+    <text x="20" y="102" class="sans" font-size="15" font-weight="600" fill="#cbd5e1">single-file web apps</text>
+    <text x="20" y="128" class="mono" font-size="11" fill="#64748b">Learning in public</text>
+  </g>
+
+  <!-- Card 4: Learning -->
+  <g transform="translate(915, 242)">
+    <rect x="0" y="0" width="285" height="148" rx="14" fill="url(#cardBg)" stroke="#7f1d1d" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="20" y="0" width="70" height="3" rx="1.5" fill="#ef4444"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#b91c1c" fill-opacity="0.22" stroke="#f87171" stroke-opacity="0.5"/>
+    <polygon points="36,27 38.5,33.5 45,36 38.5,38.5 36,45 33.5,38.5 27,36 33.5,33.5" fill="none" stroke="#fca5a5" stroke-width="1.5"/>
+    <text x="64" y="40" class="mono" font-size="11.5" font-weight="700" fill="#fca5a5" letter-spacing="1">LEARNING</text>
+    <text x="20" y="80" class="sans" font-size="15" font-weight="600" fill="#f8fafc">Whatever my next</text>
+    <text x="20" y="102" class="sans" font-size="15" font-weight="600" fill="#f8fafc">project needs</text>
+    <text x="20" y="128" class="mono" font-size="11" fill="#64748b">Always shipping</text>
+  </g>
+</svg>
