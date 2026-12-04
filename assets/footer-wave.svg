@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="spaceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#050b1c" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09183a" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="waveDeep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="45%" stop-color="#0b1f4d"/>
+      <stop offset="100%" stop-color="#143275"/>
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a1938"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="waveCrest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.75"/>
+      <stop offset="85%" stop-color="#f8fafc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle cosmic sky wash -->
+  <rect width="1200" height="170" fill="url(#spaceBg)"/>
+
+  <!-- Painted diagonal brushstroke bands -->
+  <g opacity="0.22" stroke-linecap="round">
+    <line x1="60" y1="150" x2="210" y2="20" stroke="#1d4ed8" stroke-width="18"/>
+    <line x1="190" y1="160" x2="350" y2="15" stroke="#0f2557" stroke-width="26"/>
+    <line x1="420" y1="155" x2="570" y2="25" stroke="#1e3a8a" stroke-width="22"/>
+    <line x1="680" y1="150" x2="830" y2="20" stroke="#1d4ed8" stroke-width="20"/>
+    <line x1="910" y1="160" x2="1070" y2="10" stroke="#2563eb" stroke-width="24"/>
+  </g>
+
+  <!-- Starlight & sparkles -->
+  <g fill="#f8fafc">
+    <circle cx="115" cy="42" r="1.4" opacity="0.85"/>
+    <circle cx="275" cy="28" r="1.1" opacity="0.7"/>
+    <circle cx="465" cy="52" r="1.5" opacity="0.8"/>
+    <circle cx="640" cy="30" r="1.2" opacity="0.65"/>
+    <circle cx="825" cy="44" r="1.6" opacity="0.9"/>
+    <circle cx="1015" cy="26" r="1.3" opacity="0.75"/>
+    <circle cx="1135" cy="48" r="1.4" opacity="0.8"/>
+  </g>
+  <!-- 4-point painted star glints -->
+  <g fill="#e2e8f0" opacity="0.9">
+    <path d="M180 22 L182 28 L188 30 L182 32 L180 38 L178 32 L172 30 L178 28 Z"/>
+    <path d="M745 18 L747 23 L752 25 L747 27 L745 32 L743 27 L738 25 L743 23 Z"/>
+    <path d="M1070 30 L1072 36 L1078 38 L1072 40 L1070 46 L1068 40 L1062 38 L1068 36 Z"/>
+  </g>
+  <!-- Subtle emerald glint nod -->
+  <circle cx="558" cy="36" r="1.6" fill="#22c55e" opacity="0.75"/>
+
+  <!-- Back deep cosmic wave -->
+  <path d="M0,78 C180,32 340,118 560,72 C780,26 960,104 1200,56 L1200,170 L0,170 Z" fill="url(#waveDeep)"/>
+
+  <!-- Mid cobalt wave -->
+  <path d="M0,102 C220,142 410,58 650,98 C860,132 1030,68 1200,90 L1200,170 L0,170 Z" fill="url(#waveMid)" opacity="0.88"/>
+
+  <!-- Foreground cerulean impasto wave -->
+  <path d="M0,126 C260,88 470,154 730,114 C940,82 1080,128 1200,106 L1200,170 L0,170 Z" fill="url(#waveCrest)"/>
+
+  <!-- Atmospheric Earth-horizon rim highlight -->
+  <path d="M0,126 C260,88 470,154 730,114 C940,82 1080,128 1200,106" fill="none" stroke="url(#horizonGlow)" stroke-width="2.2"/>
+</svg>
