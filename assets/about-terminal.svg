@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" width="100%">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="100%" stop-color="#091533"/>
+    </linearGradient>
+    <linearGradient id="termBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a1633"/>
+      <stop offset="100%" stop-color="#0f2352"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="538" height="298" rx="14" fill="url(#termBg)" stroke="#1e3a8a" stroke-width="1.5"/>
+  <path d="M1 15 Q1 1 15 1 L525 1 Q539 1 539 15 L539 36 L1 36 Z" fill="url(#termBar)"/>
+  <line x1="1" y1="36" x2="539" y2="36" stroke="#1e3a8a" stroke-width="1"/>
+
+  <circle cx="22" cy="19" r="5.5" fill="#ef4444" opacity="0.9"/>
+  <circle cx="40" cy="19" r="5.5" fill="#f59e0b" opacity="0.9"/>
+  <circle cx="58" cy="19" r="5.5" fill="#22c55e" opacity="0.9"/>
+  <text x="270" y="23" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">samrat@yuvs: ~/trenches</text>
+
+  <text x="22" y="64" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#22c55e" font-weight="700">$</tspan>
+    <tspan fill="#93c5fd"> whoami</tspan>
+  </text>
+  <text x="22" y="86" fill="#f8fafc" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Samrat (yuvs) — Web Developer × Cryptography</text>
+
+  <text x="22" y="120" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#22c55e" font-weight="700">$</tspan>
+    <tspan fill="#93c5fd"> cat philosophy.txt</tspan>
+  </text>
+  <text x="22" y="142" fill="#cbd5e1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Ship. Break. Fix. Repeat. Clean UI + client-side</text>
+  <text x="22" y="160" fill="#cbd5e1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">security without unnecessary backends.</text>
+
+  <text x="22" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#22c55e" font-weight="700">$</tspan>
+    <tspan fill="#93c5fd"> status --live</tspan>
+  </text>
+
+  <circle cx="30" cy="215" r="4" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="219" fill="#e2e8f0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#60a5fa" font-weight="700">Open to work  :</tspan>
+    <tspan fill="#f8fafc"> Web &amp; Full-Stack roles</tspan>
+  </text>
+
+  <circle cx="30" cy="240" r="4" fill="#38bdf8"/>
+  <text x="42" y="244" fill="#e2e8f0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#60a5fa" font-weight="700">Collaborate   :</tspan>
+    <tspan fill="#f8fafc"> Privacy tools &amp; Web Crypto</tspan>
+  </text>
+
+  <circle cx="30" cy="265" r="4" fill="#a78bfa"/>
+  <text x="42" y="269" fill="#e2e8f0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#60a5fa" font-weight="700">Ask me about  :</tspan>
+    <tspan fill="#f8fafc"> Web Crypto API, AES-GCM, PWAs</tspan>
+  </text>
+
+  <text x="22" y="290" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#22c55e" font-weight="700">$</tspan>
+  </text>
+  <rect x="38" y="279" width="8" height="13" rx="1.5" fill="#60a5fa">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

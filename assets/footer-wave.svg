@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%">
+  <defs>
+    <linearGradient id="skyFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#040814" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#050b1c" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#081533" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="waveDeep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="50%" stop-color="#0a1c47"/>
+      <stop offset="100%" stop-color="#112b66"/>
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1f4d"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="rimGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.8"/>
+      <stop offset="88%" stop-color="#f8fafc" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="175" rx="12" fill="url(#skyFade)"/>
+
+  <circle cx="95" cy="34" r="1.3" fill="#f8fafc" opacity="0.85">
+    <animate attributeName="opacity" values="0.85;0.25;0.85" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="240" cy="60" r="1.1" fill="#93c5fd" opacity="0.7"/>
+  <circle cx="410" cy="22" r="1.4" fill="#f8fafc" opacity="0.8"/>
+  <circle cx="560" cy="46" r="1.2" fill="#60a5fa" opacity="0.75"/>
+  <circle cx="715" cy="20" r="1.5" fill="#f8fafc" opacity="0.9">
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="870" cy="52" r="1.3" fill="#93c5fd" opacity="0.8"/>
+  <circle cx="1015" cy="26" r="1.4" fill="#f8fafc" opacity="0.85"/>
+  <circle cx="1135" cy="44" r="1.2" fill="#22c55e" opacity="0.85"/>
+
+  <path d="M715 13 L716.8 18.2 L722 20 L716.8 21.8 L715 27 L713.2 21.8 L708 20 L713.2 18.2 Z" fill="#f8fafc" opacity="0.92"/>
+  <path d="M1015 19 L1016.4 23.1 L1020.5 24.5 L1016.4 25.9 L1015 30 L1013.6 25.9 L1009.5 24.5 L1013.6 23.1 Z" fill="#93c5fd" opacity="0.88"/>
+
+  <path d="M0,96 C220,64 420,124 660,88 C880,52 1040,108 1200,76 L1200,175 L0,175 Z" fill="url(#waveDeep)"/>
+  <path d="M0,118 C240,146 450,80 690,112 C900,138 1060,88 1200,106 L1200,175 L0,175 Z" fill="url(#waveMid)" opacity="0.88"/>
+  <path d="M0,138 C280,108 510,160 770,126 C960,102 1090,138 1200,120 L1200,175 L0,175 Z" fill="url(#waveFront)"/>
+  <path d="M0,138 C280,108 510,160 770,126 C960,102 1090,138 1200,120" fill="none" stroke="url(#rimGlow)" stroke-width="2"/>
+
+  <text x="600" y="156" text-anchor="middle" fill="#f8fafc" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" opacity="0.92">DEEP INTO THE TRENCHES · SHIP · BREAK · FIX · REPEAT</text>
+</svg>

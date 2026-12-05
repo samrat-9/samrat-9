@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 10" width="100%">
+  <defs>
+    <linearGradient id="stripGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050a18" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#1d4ed8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#1d4ed8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#050a18" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Single thin horizon strip -->
+  <rect x="0" y="4.5" width="800" height="1" fill="url(#stripGrad)"/>
+
+  <!-- Crisp starfield -->
+  <circle cx="55" cy="2.5" r="0.65" fill="#93c5fd" opacity="0.6"/>
+  <circle cx="110" cy="7.8" r="0.8" fill="#f8fafc" opacity="0.7"/>
+  <circle cx="168" cy="2.2" r="0.6" fill="#60a5fa" opacity="0.65"/>
+  <circle cx="225" cy="7.6" r="0.85" fill="#f8fafc" opacity="0.8"/>
+  <circle cx="282" cy="2.4" r="0.65" fill="#93c5fd" opacity="0.7"/>
+  <circle cx="335" cy="7.9" r="0.7" fill="#60a5fa" opacity="0.75"/>
+  <path d="M400 1.2 L401 4 L403.8 5 L401 6 L400 8.8 L399 6 L396.2 5 L399 4 Z" fill="#f8fafc" opacity="0.95"/>
+  <circle cx="465" cy="2.1" r="0.7" fill="#60a5fa" opacity="0.75"/>
+  <circle cx="518" cy="7.6" r="0.65" fill="#93c5fd" opacity="0.7"/>
+  <circle cx="575" cy="2.4" r="0.85" fill="#f8fafc" opacity="0.8"/>
+  <circle cx="632" cy="7.8" r="0.6" fill="#60a5fa" opacity="0.65"/>
+  <circle cx="690" cy="2.2" r="0.8" fill="#f8fafc" opacity="0.7"/>
+  <circle cx="745" cy="7.5" r="0.65" fill="#93c5fd" opacity="0.6"/>
+</svg>
