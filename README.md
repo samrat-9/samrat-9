@@ -6,9 +6,10 @@
 
 <img src="./assets/yuvs-banner.png" width="100%" alt="YUVS — Cosmic Painted Space Banner" />
 
-<br/><br/>
+<h1>YUVS — <a href="https://github.com/samrat-9"><code>@samrat-9</code></a></h1>
 
-<img src="./assets/hero-header.svg" width="100%" alt="YUVS · Samrat — Web Developer & Cryptography Enthusiast" />
+**Web Developer · Cryptography Enthusiast**  
+*Building real products. Exploring cryptography in the browser. Deep into the trenches.*
 
 <p>
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Web%20%26%20Full--Stack-22c55e?style=for-the-badge&logo=githubsponsors&logoColor=f8fafc&labelColor=050a18" alt="Open to work" />
@@ -19,10 +20,20 @@
   <img src="https://komarev.com/ghpvc/?username=samrat-9&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS&abbreviated=true" alt="Profile Views" />
 </p>
 
-<img src="./assets/cosmic-divider.svg" width="78%" alt="" />
+<sub>
+  <a href="#-about-me">About</a> ·
+  <a href="#️-tech-stack">Tech Stack</a> ·
+  <a href="#-featured-projects">Projects</a> ·
+  <a href="#-where-web-meets-crypto">Web Crypto</a> ·
+  <a href="#-lets-connect">Connect</a>
+</sub>
+
+<br/><br/>
+
+<img src="./assets/cosmic-divider.svg" width="65%" alt="" />
 
 <!-- ======================================================================= -->
-<!-- ABOUT ME & POSTER                                                       -->
+<!-- ABOUT ME                                                                -->
 <!-- ======================================================================= -->
 
 <h2>👋 About Me</h2>
@@ -37,18 +48,34 @@
   <sub><b>Almost Touching Above Earth</b><br/><i>Reaching across the void — built in the trenches.</i></sub>
 </td>
 <td width="62%" valign="middle">
-  <img src="./assets/about-terminal.svg" width="100%" alt="samrat@yuvs terminal" />
-  <br/><br/>
-  I learn by shipping. Most of what I know came from building real products, breaking them in production, and fixing them until they feel solid. I care about clean interfaces, client-side security, and making cryptography actually usable in the browser — without unnecessary backends or libraries.
+
+**Samrat (yuvs)** — Web Developer × Cryptography Enthusiast
+
+I learn by shipping. Most of what I know came from building real products, breaking them in production, and fixing them until they feel solid.
+
+I care about clean interfaces, client-side security, and making cryptography actually usable in the browser — without unnecessary backends or heavy dependencies.
+
+<br/>
+
+<img src="./assets/about-terminal.svg" width="100%" alt="samrat@yuvs terminal" />
+
 </td>
 </tr>
 </table>
 
 <div align="center">
 
+| Focus | Details |
+| :--- | :--- |
+| 💼 **Open to work** | Web & Full-Stack engineering roles |
+| 🤝 **Collaborate** | Privacy-first tools, real-time apps & Web Crypto |
+| 💬 **Ask me about** | Web Crypto API, AES-256-GCM, local-first & single-file apps |
+| ⚡ **Approach** | Zero-bloat UI, browser-native APIs & fast iteration |
+| 🌱 **Currently** | Shipping & refining web products in the open |
+
 <br/>
 
-<img src="./assets/cosmic-divider.svg" width="78%" alt="" />
+<img src="./assets/cosmic-divider.svg" width="65%" alt="" />
 
 <!-- ======================================================================= -->
 <!-- TECH STACK                                                              -->
@@ -83,11 +110,11 @@
 ### 🔐 Cryptography & Security
 <img src="https://skillicons.dev/icons?i=solidity,python,bash&theme=dark&perline=3" alt="Crypto" />
 <p>
-  <img src="https://img.shields.io/badge/Web%20Crypto%20API-050a18?style=flat-square&logo=letsencrypt&logoColor=38bdf8" alt="Web Crypto" />
-  <img src="https://img.shields.io/badge/AES--GCM%20·%20RSA%20·%20ECC-050a18?style=flat-square&logo=openssl&logoColor=60a5fa" alt="AES RSA ECC" />
-  <img src="https://img.shields.io/badge/Hashing%20·%20Signatures-050a18?style=flat-square&logo=gnuprivacyguard&logoColor=38bdf8" alt="Hashing" />
-  <img src="https://img.shields.io/badge/JWT-050a18?style=flat-square&logo=jsonwebtokens&logoColor=60a5fa" alt="JWT" />
-  <img src="https://img.shields.io/badge/Web3.js-050a18?style=flat-square&logo=ethereum&logoColor=38bdf8" alt="Web3.js" />
+  <img src="https://img.shields.io/badge/Web%20Crypto%20API-050a18?style=for-the-badge&logo=letsencrypt&logoColor=38bdf8" alt="Web Crypto" />
+  <img src="https://img.shields.io/badge/AES--GCM%20·%20RSA%20·%20ECC-050a18?style=for-the-badge&logo=openssl&logoColor=60a5fa" alt="AES RSA ECC" />
+  <img src="https://img.shields.io/badge/Hashing%20·%20Signatures-050a18?style=for-the-badge&logo=gnuprivacyguard&logoColor=38bdf8" alt="Hashing" />
+  <img src="https://img.shields.io/badge/JWT-050a18?style=for-the-badge&logo=jsonwebtokens&logoColor=60a5fa" alt="JWT" />
+  <img src="https://img.shields.io/badge/Web3.js-050a18?style=for-the-badge&logo=ethereum&logoColor=38bdf8" alt="Web3.js" />
 </p>
 
 </td>
@@ -95,10 +122,12 @@
 
 ### 🧰 Tools & Deployment
 <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,vscode&theme=dark&perline=5" alt="Tools" />
+<br/>
+<sub>Git · GitHub · Vercel · Netlify · VS Code</sub>
 <p>
-  <img src="https://img.shields.io/badge/Vercel-050a18?style=flat-square&logo=vercel&logoColor=f8fafc" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-050a18?style=flat-square&logo=netlify&logoColor=38bdf8" alt="Netlify" />
-  <img src="https://img.shields.io/badge/GitHub-050a18?style=flat-square&logo=github&logoColor=f8fafc" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-050a18?style=for-the-badge&logo=vercel&logoColor=f8fafc" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Netlify-050a18?style=for-the-badge&logo=netlify&logoColor=38bdf8" alt="Netlify" />
+  <img src="https://img.shields.io/badge/GitHub-050a18?style=for-the-badge&logo=github&logoColor=f8fafc" alt="GitHub" />
 </p>
 
 </td>
@@ -109,64 +138,96 @@
 
 <br/>
 
-<img src="./assets/cosmic-divider.svg" width="78%" alt="" />
+<img src="./assets/cosmic-divider.svg" width="65%" alt="" />
 
 <!-- ======================================================================= -->
 <!-- FEATURED PROJECTS                                                       -->
 <!-- ======================================================================= -->
 
 <h2>🚀 Featured Projects</h2>
-<sub>Click any card to launch the live app ↗</sub>
+<sub>Live web apps, games, fintech tools, and browser-native experiments</sub>
 
 </div>
 
 <table width="100%">
 <tr>
-<td width="50%">
-  <a href="https://circle09.netlify.app/">
-    <img src="./assets/card-circle.svg" width="100%" alt="Circle — Real-time private chat" />
-  </a>
+<td width="50%" valign="top">
+
+### 💬 [Circle ↗](https://circle09.netlify.app/)
+**Real-time private chat**  
+Rooms, DMs, groups, stories, polls, voice notes, and disappearing messages. No phone number required.
+
+`React` · `Firebase` · `Web Crypto` · `PWA`
+
 </td>
-<td width="50%">
-  <a href="https://ourludo0.netlify.app/">
-    <img src="./assets/card-ludo.svg" width="100%" alt="Our Ludo — Multiplayer Ludo" />
-  </a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <a href="https://madebysam.netlify.app/">
-    <img src="./assets/card-scallywag.svg" width="100%" alt="Scallywag Farms — Island farming simulation" />
-  </a>
-</td>
-<td width="50%">
-  <a href="https://saintcurb.netlify.app/">
-    <img src="./assets/card-saintcurb.svg" width="100%" alt="Saint Curb — Streetwear e-commerce" />
-  </a>
+<td width="50%" valign="top">
+
+### 🎲 [Our Ludo ↗](https://ourludo0.netlify.app/)
+**Multiplayer Ludo**  
+Classic board game with smooth online play and real-time movement. Roll together, race home.
+
+`React` · `Realtime` · `Game Logic`
+
 </td>
 </tr>
 <tr>
-<td width="50%">
-  <a href="https://krelon.netlify.app/">
-    <img src="./assets/card-krelon.svg" width="100%" alt="Krelon — Cashflow & Invoice Chaser" />
-  </a>
+<td width="50%" valign="top">
+
+### 🌱 [Scallywag Farms ↗](https://madebysam.netlify.app/)
+**Island farming simulation**  
+Farm, fish, craft, and build on a peaceful island with automatic local progress saving.
+
+`JavaScript` · `Game Loop` · `Local Persistence`
+
 </td>
-<td width="50%">
-  <a href="https://kestrelsol.netlify.app/#create">
-    <img src="./assets/card-kestrel.svg" width="100%" alt="Kestrel — Solana Token Launch Terminal" />
-  </a>
+<td width="50%" valign="top">
+
+### 🧢 [Saint Curb ↗](https://saintcurb.netlify.app/)
+**Streetwear e-commerce**  
+Oversized fits and heavy basics for those who live at curb level — full catalogue and responsive storefront.
+
+`React` · `E-commerce` · `Responsive`
+
 </td>
 </tr>
 <tr>
-<td width="50%">
-  <a href="https://reckon0.netlify.app/">
-    <img src="./assets/card-reckon.svg" width="100%" alt="Reckon — Browser spreadsheet" />
-  </a>
+<td width="50%" valign="top">
+
+### 💰 [Krelon ↗](https://krelon.netlify.app/)
+**Cashflow & Invoice Chaser**  
+Agency AR tool with invoices, automated follow-up sequences, client portal, and DSO tracking.
+
+`React` · `Finance` · `Dashboard`
+
 </td>
-<td width="50%">
-  <a href="https://dayline0.netlify.app/">
-    <img src="./assets/card-dayline.svg" width="100%" alt="Dayline — Daily planner & routine tracker" />
-  </a>
+<td width="50%" valign="top">
+
+### 🦅 [Kestrel ↗](https://kestrelsol.netlify.app/#create)
+**Solana Token Launch Terminal**  
+Create SPL tokens, seed Raydium liquidity, revoke authorities, and swap via Jupiter.
+
+`Solana` · `Web3` · `Raydium` · `Jupiter`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [Reckon ↗](https://reckon0.netlify.app/)
+**Browser spreadsheet**  
+Excel-like workbook in the browser with templates for budgets, invoices, timesheets, and charts.
+
+`JavaScript` · `Spreadsheet` · `Charts`
+
+</td>
+<td width="50%" valign="top">
+
+### 📅 [Dayline ↗](https://dayline0.netlify.app/)
+**Daily planner & routine tracker**  
+Time-blocked day view, hydration tracking, mood check-ins, and local-first storage with optional sync.
+
+`React` · `Firebase` · `Productivity`
+
 </td>
 </tr>
 </table>
@@ -175,7 +236,7 @@
 
 <br/>
 
-<img src="./assets/cosmic-divider.svg" width="78%" alt="" />
+<img src="./assets/cosmic-divider.svg" width="65%" alt="" />
 
 <!-- ======================================================================= -->
 <!-- WHERE WEB MEETS CRYPTO                                                  -->
@@ -185,9 +246,13 @@
 
 *Real authenticated encryption, right in the browser — zero backends, zero external libraries.*
 
-<br/>
-
-<img src="./assets/crypto-pipeline.svg" width="100%" alt="AES-256-GCM Browser Encryption Pipeline" />
+<p>
+  <img src="https://img.shields.io/badge/1.%20256--bit%20Key-050a18?style=flat-square&logo=keycdn&logoColor=38bdf8" alt="Step 1" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/2.%2096--bit%20IV-050a18?style=flat-square&logo=gnupg&logoColor=60a5fa" alt="Step 2" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/3.%20AES--GCM-1d4ed8?style=flat-square&logo=letsencrypt&logoColor=f8fafc" alt="Step 3" />
+</p>
 
 </div>
 
@@ -222,9 +287,18 @@ const cipher = await crypto.subtle.encrypt(
 
 </details>
 
+<details>
+<summary><b>Why browser-native AES-GCM?</b></summary>
+
+- **Zero-trust client boundary:** Plaintext never leaves the user's device unencrypted.
+- **Built-in authentication:** GCM's 128-bit authentication tag detects tampering before decryption.
+- **Native speed:** Hardware-accelerated via the browser's `SubtleCrypto` engine with zero bundle overhead.
+
+</details>
+
 <br/>
 
-<img src="./assets/cosmic-divider.svg" width="78%" alt="" />
+<img src="./assets/cosmic-divider.svg" width="65%" alt="" />
 
 <!-- ======================================================================= -->
 <!-- CONNECT & FOOTER                                                        -->
@@ -253,7 +327,8 @@ const cipher = await crypto.subtle.encrypt(
   </a>
 </p>
 
-<br/>
+> **“Deep into the trenches.”**  
+> *Learning by building. Ship. Break. Fix. Repeat.*
 
 <img src="./assets/footer-wave.svg" width="100%" alt="Cosmic starry space wave footer" />
 
