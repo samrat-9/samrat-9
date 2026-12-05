@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 118" width="100%">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="50%" stop-color="#081430"/>
+      <stop offset="100%" stop-color="#050b1c"/>
+    </linearGradient>
+    <linearGradient id="heroBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#040814" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="116" rx="16" fill="url(#heroBg)" stroke="url(#heroBorder)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="116" rx="16" fill="url(#heroGlow)"/>
+
+  <!-- Subtle starfield -->
+  <circle cx="58" cy="28" r="1.2" fill="#93c5fd" opacity="0.65"/>
+  <circle cx="132" cy="88" r="1" fill="#f8fafc" opacity="0.5"/>
+  <circle cx="764" cy="24" r="1.3" fill="#60a5fa" opacity="0.7"/>
+  <circle cx="838" cy="84" r="1.1" fill="#f8fafc" opacity="0.55"/>
+  <path d="M810 34 L811.4 37.6 L815 39 L811.4 40.4 L810 44 L808.6 40.4 L805 39 L808.6 37.6 Z" fill="#93c5fd" opacity="0.85"/>
+
+  <!-- Live status pill -->
+  <rect x="28" y="20" width="164" height="24" rx="12" fill="#07132c" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="43" cy="32" r="4" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="36" fill="#86efac" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4">AVAILABLE TO BUILD</text>
+
+  <!-- Handle pill -->
+  <rect x="748" y="20" width="124" height="24" rx="12" fill="#0b1b3f" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="810" y="36" text-anchor="middle" fill="#93c5fd" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">@samrat-9</text>
+
+  <!-- Main Heading -->
+  <text x="450" y="66" text-anchor="middle" fill="#f8fafc" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="0.6">YUVS <tspan fill="#60a5fa">·</tspan> SAMRAT</text>
+
+  <!-- Subtitle -->
+  <text x="450" y="92" text-anchor="middle" fill="#cbd5e1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Web Developer &amp; Cryptography Enthusiast — building real products &amp; browser-native crypto.</text>
+</svg>
