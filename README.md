@@ -55,13 +55,26 @@ I learn by shipping. Most of what I know came from building real products, break
 
 I care about clean interfaces, client-side security, and making cryptography actually usable in the browser — without unnecessary backends or heavy dependencies.
 
-<br/>
-
-<img src="./assets/about-terminal.svg" width="100%" alt="samrat@yuvs terminal" />
+- **Client-First Architecture:** Local persistence, PWAs, and browser-native APIs before reaching for servers.
+- **Zero-Trust Security:** Keeping sensitive keys and plaintext inside `SubtleCrypto` memory boundaries.
+- **Fast Iteration:** From idea to live URL — ship, stress-test, refine, repeat.
 
 </td>
 </tr>
 </table>
+
+```bash
+samrat@yuvs:~$ whoami
+> Samrat (yuvs) — Web Developer × Cryptography Enthusiast
+
+samrat@yuvs:~$ cat philosophy.txt
+> Ship. Break. Fix. Repeat. Deep into the trenches.
+
+samrat@yuvs:~$ status --live
+> ● Open to work   : Web & Full-Stack engineering roles
+> ● Open to collab : Privacy-first tools, real-time apps & Web Crypto
+> ● Currently      : Building clean interfaces & browser-native security
+```
 
 <div align="center">
 
@@ -247,32 +260,53 @@ Time-blocked day view, hydration tracking, mood check-ins, and local-first stora
 *Real authenticated encryption, right in the browser — zero backends, zero external libraries.*
 
 <p>
-  <img src="https://img.shields.io/badge/1.%20256--bit%20Key-050a18?style=flat-square&logo=keycdn&logoColor=38bdf8" alt="Step 1" />
+  <img src="https://img.shields.io/badge/1.%20PBKDF2%20%2F%20Key-050a18?style=flat-square&logo=keycdn&logoColor=38bdf8" alt="Step 1" />
   &nbsp;→&nbsp;
   <img src="https://img.shields.io/badge/2.%2096--bit%20IV-050a18?style=flat-square&logo=gnupg&logoColor=60a5fa" alt="Step 2" />
   &nbsp;→&nbsp;
-  <img src="https://img.shields.io/badge/3.%20AES--GCM-1d4ed8?style=flat-square&logo=letsencrypt&logoColor=f8fafc" alt="Step 3" />
+  <img src="https://img.shields.io/badge/3.%20AES--256--GCM-1d4ed8?style=flat-square&logo=letsencrypt&logoColor=f8fafc" alt="Step 3" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/4.%20Verify%20%26%20Decrypt-050a18?style=flat-square&logo=openssl&logoColor=22c55e" alt="Step 4" />
 </p>
 
 </div>
 
 ```js
-// encrypt.js — AES-256-GCM via Web Crypto API
-const key = await crypto.subtle.generateKey(
-  { name: "AES-GCM", length: 256 },
-  true,
-  ["encrypt", "decrypt"]
-);
+// crypto-vault.js — End-to-end AES-256-GCM encryption & decryption via Web Crypto API
+const encoder = new TextEncoder();
+const decoder = new TextDecoder();
 
-const iv   = crypto.getRandomValues(new Uint8Array(12));
-const data = new TextEncoder().encode("ship. break. fix.");
+export async function generateVaultKey() {
+  return crypto.subtle.generateKey(
+    { name: "AES-GCM", length: 256 },
+    false, // non-extractable key stays inside SubtleCrypto
+    ["encrypt", "decrypt"]
+  );
+}
 
-const cipher = await crypto.subtle.encrypt(
-  { name: "AES-GCM", iv },
-  key,
-  data
-);
-// → Authenticated ciphertext 🔒
+export async function sealMessage(plaintext, key) {
+  const iv = crypto.getRandomValues(new Uint8Array(12)); // 96-bit unique nonce
+  const ciphertext = await crypto.subtle.encrypt(
+    { name: "AES-GCM", iv },
+    key,
+    encoder.encode(plaintext)
+  );
+  return { iv, ciphertext: new Uint8Array(ciphertext) };
+}
+
+export async function openMessage({ iv, ciphertext }, key) {
+  const plaintext = await crypto.subtle.decrypt(
+    { name: "AES-GCM", iv },
+    key,
+    ciphertext
+  );
+  return decoder.decode(plaintext);
+}
+
+// Usage
+const key = await generateVaultKey();
+const sealed = await sealMessage("ship. break. fix. repeat.", key);
+const verified = await openMessage(sealed, key); // Throws if tampered 🔒
 ```
 
 <div align="center">
@@ -281,9 +315,10 @@ const cipher = await crypto.subtle.encrypt(
 
 | Step | API Call | Purpose |
 | :--- | :--- | :--- |
-| **1. Key Gen** | `crypto.subtle.generateKey` | Creates a 256-bit key in browser memory |
-| **2. Nonce / IV** | `crypto.getRandomValues` | Generates a secure 12-byte (96-bit) IV |
-| **3. Encrypt** | `crypto.subtle.encrypt` | Produces confidentiality + integrity tag |
+| **1. Key Gen** | `crypto.subtle.generateKey` | Creates a non-extractable 256-bit key in browser memory |
+| **2. Nonce / IV** | `crypto.getRandomValues` | Generates a fresh CSPRNG 12-byte (96-bit) IV per message |
+| **3. Seal** | `crypto.subtle.encrypt` | Produces ciphertext + 128-bit authentication tag |
+| **4. Open** | `crypto.subtle.decrypt` | Verifies tag integrity before returning plaintext |
 
 </details>
 
